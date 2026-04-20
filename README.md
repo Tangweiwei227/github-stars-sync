@@ -1,5 +1,7 @@
 # github-stars-sync
 
+[English](./README.md) · [简体中文](./README_CN.md)
+
 A [Claude Code](https://claude.ai/code) skill that syncs your GitHub starred repositories into a Notion database — incrementally, without duplicates.
 
 ## What it does
