@@ -1,5 +1,7 @@
 # github-stars-sync
 
+[English](./README.md) · [简体中文](./README_CN.md)
+
 一个 [Claude Code](https://claude.ai/code) 技能，将你的 GitHub 收藏仓库同步到 Notion 数据库——增量同步，不会重复导入。
 
 ## 功能介绍
